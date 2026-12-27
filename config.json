@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "autoSelectChineseOnFirstRun": true,
+  "firstRunApplied": false,
+  "enableHotReloadF5": true,
+  "wrapReportCjkCharsPerLine": 24,
+  "enableOsFontFallback": true,
+  "logMissingKeys": true,
+  "localeCode": "zh-CN",
+  "localeDisplayName": "Chinese (Simplified) (zh-CN)"
+}

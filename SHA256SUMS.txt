@@ -1,0 +1,24 @@
+# INARI: The Seven Daughters (Playtest) - Simplified Chinese Localization Mod v1.0.0
+# SHA-256 Checksums (relative to game root directory: INARI Playtest\)
+#
+# Verification (Windows PowerShell):
+#   Get-FileHash -Algorithm SHA256 .\winhttp.dll
+#   Get-FileHash -Algorithm SHA256 .\InariChineseMod\InariChineseMod.dll
+#
+# Security & Source Transparency:
+#   - winhttp.dll is the unmodified official release binary from NeighTools/UnityDoorstop v4.6.0 (x64):
+#     https://github.com/NeighTools/UnityDoorstop/releases/tag/v4.6.0
+#     (also mirrored in InariChineseMod/tools/doorstop/winhttp.dll with LGPL-2.1 LICENSE)
+#   - InariChineseMod.dll is built directly from the included C# source (InariChineseMod/src/InariChineseMod.cs)
+#     using Windows built-in .NET csc.exe via InariChineseMod/src/build.ps1.
+#   - Zero files inside Inari_Data/ are modified or redistributed.
+
+0f39399eba05dea9419781187ae2a6b0555afcdf1859f1319b6213be7729013b  winhttp.dll
+a283dc4afae5e8084b1c2f8e70288ee304a7057fb80a2a94a6b378e9d96a96e2  doorstop_config.ini
+02d118d047408814b3360bee4bfdf030ae765f8e6de2ff83d4cde07df31e8eb6  InariChineseMod/InariChineseMod.dll
+38c8a4450d089d35d6e03fb244048f02a8ca7ce0420c0b8bba4971854cbdb7f1  InariChineseMod/translations/UITable.json
+cde34ff2014ae940580df7808c339ebb31b89eab071a9b2aad47cbe1e9aee11d  InariChineseMod/translations/ReportTable.json
+6c8b8694617d7f259dc8eaf7e3c224943d1ab5cdf623dfd49ccf752fad7fa0f3  InariChineseMod/translations/TutorialTable.json
+22714c20f690903aeec875b115edb0d233cda61d5b66ceb57edb7fe0c487ee4b  InariChineseMod/translations/ItemTable.json
+97864d61ead2e4507b6f7dd2d4b6a53ba09bcff64baa35e303d24b9c2476815e  InariChineseMod/translations/BarkTable.json
+3925fd9c9921cdd1a2dcbb910a8062c3bfe7cc044a0450a6a862d5e64f5e932f  InariChineseMod/translations/DialogueTable.json
