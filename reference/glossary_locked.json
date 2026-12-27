@@ -1,0 +1,483 @@
+{
+  "_meta": {
+    "game": "INARI: The Seven Daughters (Playtest)",
+    "steam_app_id_playtest": 5573140,
+    "steam_app_id_main": 3910680,
+    "developer": "1HP STUDIO",
+    "publisher": "Devolver Digital",
+    "target_locale": "zh-CN",
+    "status": "FINAL_LOCKED",
+    "naming_system": "Unified Refined East Asian Hanzi (东亚雅译汉字体系)",
+    "source_priority": "Use Korean (ko) as primary authorial source for Hanja roots, nuance, and speech registers, cross-checked against English (en), EXCEPT for explicit overrides listed in anomaly_resolutions."
+  },
+  "characters": [
+    {
+      "ko": "이즈나",
+      "en": "Izuna",
+      "zh_CN": "泉奈",
+      "gender": "female",
+      "role": "Protagonist; white Spirit Fox Executioner of the High Realm",
+      "titles": {
+        "사신 / The Reaper": "死神",
+        "집행자 / Executioner": "处决者",
+        "사신 이즈나 / Izuna the Reaper": "死神泉奈"
+      },
+      "voice_profile": {
+        "to_dragon_lord": "Archaic devout vassal register (하십시오체); addresses him as 主君.",
+        "to_mortals_and_princesses": "Cold, laconic, detached plain speech (반말 + literary endings); never emotional or vulgar; addresses Kanae as 佳奈惠公主 (never 殿下)."
+      }
+    },
+    {
+      "ko": "천신",
+      "en": "The Dragon Lord",
+      "zh_CN": "天神",
+      "gender": "male",
+      "role": "Supreme creator deity (Azure Dragon), father of the Seven Princesses",
+      "contextual_forms": {
+        "speaker_nameplate": "天神",
+        "푸른 용 천신 / Azure Dragon": "青龙天神",
+        "천룡 / The dragon (Kamura)": "天龙",
+        "천신님 / the Lord": "天神大人",
+        "주군 / my Lord (Izuna)": "主君",
+        "아버지 / Father (Kanae)": "父亲",
+        "그분 / His (Izuna, Aki)": "那位大人"
+      },
+      "voice_profile": {
+        "register": "Archaic sovereign imperial decree (하라체/하노라/-더구나); self-reference 吾 / 为父; aloof paternalism mixed with absolute cosmic authority."
+      },
+      "do_not_use": ["龙王 (in-game dialogue/nameplate — conflicts with Korean 천신 & evokes 东海龙王)"]
+    },
+    {
+      "ko": "일곱 공주",
+      "en": "The Seven Daughters / Seven Princesses",
+      "zh_CN": "七位公主",
+      "short_form": "七公主",
+      "notes": "In all 977 playtest strings, Korean is 100% 공주 (公主) and English is Princess. Use 公主 / 公主殿下 / 七位公主 throughout in-game text."
+    },
+    {
+      "ko": "카나에",
+      "en": "Kanae",
+      "zh_CN": "佳奈惠",
+      "gender": "female",
+      "role": "One of the Seven Princesses; benevolent ruler of 花轮城 (The Crimson Gardens)",
+      "contextual_forms": {
+        "speaker_nameplate": "佳奈惠",
+        "boss_card_name": "佳奈惠",
+        "boss_card_title": "公主",
+        "formal_or_izuna": "佳奈惠公主",
+        "loyalist_address": "公主殿下"
+      },
+      "voice_profile": {
+        "private_and_letters": "Warm, articulate, elder-sister affection with dry wit and poetic introspection (친근한 반말).",
+        "combat_and_defiance": "Regal, fierce, dignified, deeply devoted to her mortal subjects; addresses Izuna as 死神泉奈 / 你."
+      }
+    },
+    {
+      "ko": "수호병 아키",
+      "en": "Guardian Aki",
+      "zh_CN": "守护者·亚树",
+      "short_name": "亚树",
+      "gender": "male",
+      "role": "Wall Guardian of Northern Gate; Yuki's older brother",
+      "contextual_forms": {
+        "speaker_nameplate": "守护者·亚树",
+        "boss_card_name": "亚树",
+        "boss_card_title": "守护者",
+        "subordinate_address": "亚树大人",
+        "title_noun": "守护者"
+      },
+      "voice_profile": {
+        "register": "Fierce, resolute, youthful martial loyalty (해라체/단호한 반말); reveres Kanae as 公主殿下 / 那位大人; uncompromising defiance against the High Realm."
+      }
+    },
+    {
+      "ko": "유키",
+      "en": "Yuki",
+      "zh_CN": "由纪",
+      "gender": "female",
+      "role": "Researcher & close aide to Kanae; Aki's younger sister",
+      "contextual_forms": {
+        "speaker_nameplate": "由纪",
+        "subordinate_address": "由纪大人"
+      },
+      "voice_profile": {
+        "register": "Polite, earnest, soft-spoken yet resilient (하십시오체 to Kanae/Izuna/soldiers; gentle 해요체 to researchers); uses 您/请 when pleading; precise and clinical in reports."
+      }
+    },
+    {
+      "ko": "이카네",
+      "en": "Ikane",
+      "zh_CN": "伊兼",
+      "gender": "female",
+      "role": "One of the Seven Princesses; ruler of 青铜城 (Bronze Citadel)",
+      "voice_profile": {
+        "register": "Cool, analytical, terse military strategist (간결한 반말); commands with stark intensity."
+      }
+    },
+    {
+      "ko": "카토리 공주",
+      "en": "Princess Katori",
+      "zh_CN": "香取公主",
+      "short_name": "香取",
+      "gender": "female",
+      "role": "One of the Seven Princesses; ruler of 琴川区 (Kotosen District)"
+    },
+    {
+      "ko": "유메 공주",
+      "en": "Princess Yume",
+      "zh_CN": "悠芽公主",
+      "short_name": "悠芽",
+      "gender": "female",
+      "role": "One of the Seven Princesses; ruler of the Lake domain"
+    },
+    {
+      "ko": "카무라",
+      "en": "Kamura",
+      "zh_CN": "神村",
+      "role": "Officer/aide under Ikane at Bronze Citadel",
+      "voice_profile": {
+        "register": "Respectful, composed officer (해요체/하십시오체); refers to Dragon Lord as 天龙."
+      }
+    },
+    {
+      "ko": "사하",
+      "en": "Saha",
+      "zh_CN": "佐羽",
+      "role": "Subordinate under Ikane at Bronze Citadel",
+      "voice_profile": {
+        "register": "Formal subordinate (하십시오체)."
+      }
+    },
+    {
+      "ko": "군단장 우보 씨",
+      "en": "Commander Ubo",
+      "zh_CN": "宇保军团长",
+      "role": "Military commander in 花轮城 (mentioned in Kanae's note to Aki)"
+    },
+    {
+      "ko": "키루",
+      "en": "Kiru",
+      "zh_CN": "希琉",
+      "role": "Researcher, co-author of Bundlebug report"
+    },
+    {
+      "ko": "츠무기",
+      "en": "Tsumugi",
+      "zh_CN": "紬",
+      "role": "Researcher, co-author of Petal Processing Guide"
+    },
+    {
+      "ko": "쿄로",
+      "en": "Kyoro",
+      "zh_CN": "巧洛",
+      "role": "Kanae's shy pet Bundlebug kept in her quarters"
+    },
+    {
+      "ko": "메이",
+      "en": "Mei",
+      "zh_CN": "芽衣",
+      "role": "Unused branch template speaker"
+    },
+    {
+      "ko": "어린 시녀",
+      "en": "Young Handmaid",
+      "zh_CN": "年幼侍女"
+    },
+    {
+      "ko": "병사",
+      "en": "Soldier",
+      "zh_CN": "士兵"
+    },
+    {
+      "ko": "기관사",
+      "en": "Train Engineer",
+      "zh_CN": "列车司机"
+    },
+    {
+      "ko": "검수원 청년",
+      "en": "Young Inspector",
+      "zh_CN": "年轻检货员"
+    },
+    {
+      "ko": "소녀 기계공",
+      "en": "Girl Mechanic",
+      "zh_CN": "少女机械师"
+    },
+    {
+      "ko": "동료 기계공",
+      "en": "Fellow Mechanic",
+      "zh_CN": "同伴机械师"
+    }
+  ],
+  "locations": {
+    "천계 / The High Realm": "天界",
+    "지상 / Mortal Realm (formal)": "凡间",
+    "지상 / Mortal Realm (colloquial)": "地上",
+    "화륜성 / The Crimson Gardens": "花轮城",
+    "청동성 / Bronze Citadel": "青铜城",
+    "코토센 지구 / 코토센 구역 / Kotosen District": "琴川区",
+    "호수 / Lake (region header)": "湖区",
+    "북문 진입교 / Northern Gate Bridge": "北门引桥",
+    "북동쪽 성벽 진입교 / Northeast Castle Wall Bridge": "东北城墙引桥",
+    "북문 일대 / Northern Gate": "北门一带",
+    "북동쪽 검문 초소 / northeast sentry post": "东北检哨站",
+    "제3 원료 가공소 / Petal Processing Plant No. 3": "三号花瓣加工厂",
+    "중앙 온실 / Central Conservatory": "中央温室",
+    "중앙 연구동 / Central Research Wing": "中央研究翼",
+    "내궁 / Inner Palace": "内宫",
+    "공주의 방 / Princess Kanae's Quarters": "公主居室",
+    "공주의 침전 / Princess Kanae's Bedchambers": "公主的寝殿",
+    "알현실 / Audience Hall": "谒见厅",
+    "8번 승강장 / Platform 8": "8号站台"
+  },
+  "lore_and_items": {
+    "『천계경』 창세편 / The Codex, Genesis": "《天界经·创世篇》",
+    "여우 정령들 / Spirit Foxes": "狐灵",
+    "붉은 복사꽃 / Crimson Blossoms (formal)": "绯红桃花",
+    "복사꽃 / Crimson Blossoms (general)": "桃花",
+    "복사나무 / Crimson Blossom tree": "桃树",
+    "복사씨 기름 / sunseed oil": "桃仁油",
+    "진홍빛 / Burgundy": "绛红",
+    "다홍빛 / Scarlet": "朱红",
+    "담홍빛 / Blush": "淡红",
+    "뭉치벌레 / Bundlebugs": "团团虫",
+    "천옥 / Holy Jade": "天玉",
+    "빛의 재해 / Calamity of Light": "光之灾厄",
+    "천벌": "天罚",
+    "옥새 / Royal Seal": "玉玺",
+    "기계병 / automatons": "机械兵",
+    "조총 / matchlock rifle": "火铳",
+    "꽃잎 탄환 / Bullet Necklace": "花瓣弹坠",
+    "자개함 / mother-of-pearl box": "螺钿匣",
+    "뿌리향유 / root oil": "根香油",
+    "놋쇠 열쇠 / Brass Key": "黄铜钥匙",
+    "종이 한 장 / Sheet of Paper": "一张纸",
+    "복사꽃 화약고 관리 수칙 / Safety Guidelines": "桃花火药库管理守则",
+    "날카로운 강철 조각": "锋利钢片"
+  },
+  "mechanics_and_combat": {
+    "수리검 / Kunai": "苦无",
+    "수리검 던지기 / Throw Kunai": "投掷苦无",
+    "수리검 순간 이동 / Kunai Blink": "苦无闪现",
+    "순간 이동 / Blink": "闪现",
+    "수리검 회수 / Recall Kunai": "回收苦无",
+    "특수 수리검 / Special Kunai": "特殊苦无",
+    "도화 수리검 / Explosive Kunai": "桃花苦无",
+    "표식 / Mark": "印记",
+    "표식 공격 / Marked Strike": "印记斩击",
+    "표식 생성 / Apply a Mark": "施加印记",
+    "표식 폭발 / Detonate Marks": "引爆印记",
+    "표식 중첩 / Stack Marks": "印记叠加",
+    "폭발 범위 / detonation radius": "引爆范围",
+    "기력 / Stamina": "气力",
+    "베기 / Slash": "斩击",
+    "대시 / Dash": "冲刺",
+    "저스트 회피 / Perfect Dodge": "完美闪避",
+    "암살 / Assassination": "暗杀",
+    "영혼 불꽃 / Soul Flame": "魂火",
+    "영혼 불꽃 게이지 / Soul Flame gauge": "魂火槽",
+    "영혼 회수 / Reclaim Soul": "灵魂回收",
+    "영혼 파편 / Soul Shard": "灵魂碎片",
+    "점프 / Jump": "跳跃",
+    "2단 점프 / Double Jump": "二段跳",
+    "하단 점프 / Drop Through": "下跳",
+    "벽 타기 / Wall Climb": "攀墙",
+    "벽에서 점프 / Wall Jump": "蹬墙跳"
+  },
+  "report_terms": {
+    "긴급 전문 / URGENT DISPATCH": "紧急电文",
+    "현장 보고 / STATUS REPORT": "现场报告",
+    "상황 갱신 / STATUS UPDATE": "战况更新",
+    "최종 보고 / FINAL REPORT": "最终报告",
+    "발신 / TRANSMITTED": "发报",
+    "잔존 병력 / REMAINING FORCES": "残存兵力",
+    "없음 / NONE": "无",
+    "REPORT_LABEL_UNIT (명 / '')": "名",
+    "화륜성 지부 / CRIMSON GARDENS OUTPOST": "花轮城分部",
+    "성벽 정찰조 1팀 / WALL PATROL TEAM 1": "城墙侦察组一队",
+    "성내 정찰조 2팀 / CASTLE PATROL TEAM 2": "城内侦察组二队",
+    "망원 관측조 / LOOKOUTS": "瞭望观测组",
+    "첩보조 / INTELLIGENCE": "情报组",
+    "첨탑 감시조 / LOOKOUTS": "尖塔监视组"
+  },
+  "ui_locked": {
+    "UI_MainMenu_StartGame": "开始游戏",
+    "UI_MainMenu_NewGame_Title": "新游戏",
+    "UI_MainMenu_Load_Title": "读取存档",
+    "UI_Load_Continue": "继续游戏",
+    "UI_MainMenu_Resume_Button": "继续",
+    "UI_Load_AreaSelect": "选择区域",
+    "UI_Load_DeleteData": "删除存档",
+    "UI_MainMenu_BossChallenge": "首领挑战",
+    "UI_MainMenu_Option": "设置",
+    "UI_MainMenu_Option_Button": "设置",
+    "UI_MainMenu_Credit": "制作人员",
+    "UI_MainMenu_Credit_Title": "制作人员",
+    "UI_MainMenu_ExitGame": "退出游戏",
+    "UI_PersistableGameScene_MainMenu": "主菜单",
+    "UI_MainMenu_Language": "语言 - 简体中文",
+    "UI_MainMenu_Tutorial_Button": "动作指南",
+    "UI_TutorialArchive_BasicCombat": "基础战斗",
+    "UI_TutorialArchive_SpecialShuriken": "特殊苦无",
+    "UI_MainMenu_EasyMode": "简单",
+    "UI_MainMenu_HardMode": "困难",
+    "UI_MainMenu_SwitchToEasy_Button": "切换至简单难度",
+    "UI_MainMenu_SetDefaultButton": "恢复默认",
+    "UI_MainMenu_Toggle_State0": "开启",
+    "UI_MainMenu_Toggle_State1": "关闭",
+    "UI_MainMenu_Yes": "是",
+    "UI_MainMenu_No": "否",
+    "UI_PopUp_Cancel": "关闭",
+    "UI_Cutscene_Hint_Skip": "跳过",
+    "UI_PersistableGameScene_Text (TMP)": "加载中……",
+    "UI_Qte_Success": "成功",
+    "UI_Qte_Fail": "失败",
+    "UI_Boss_Kanae": "佳奈惠",
+    "UI_Boss_Kanae_Title": "公主",
+    "UI_Boss_KanaeDoorKeeper": "亚树",
+    "UI_Boss_KanaeDoorKeeper_Title": "守护者",
+    "CAP_Timeline_ch01_ikane_demoEnd_ToBeContinued": "未完待续"
+  },
+  "formatting_rules": {
+    "punctuation": "Full-width Simplified Chinese (，。！？：；……——·), double quotes “” and single quotes ‘’, book titles 《》.",
+    "preserve_verbatim_tags": [
+      "<waitfor=...>", "<color=...>", "</color>", "<size=...>",
+      "<shake>", "<shake ...>", "</shake>", "<speed=...>", "<br>",
+      "<emotion=...>", "</emotion>", "<i>", "</i>", "<b>", "</b>",
+      "<wave>", "</wave>", "<bounce>", "</bounce>", "<shine=...>", "</shine>",
+      "<camshake=...>", "{impact...}", "{/impact}"
+    ],
+    "preserve_verbatim_placeholders": [
+      "{0}",
+      "{Key:Throw}", "{Key:ShurikenMove}", "{Key:ShurikenCancel}",
+      "{Key:Throw&ShurikenMove}", "{Key:GP_Throw&ShurikenMove}",
+      "{Key:Attack}", "{Key:GP_Attack}", "{Key:Dash}", "{Key:GP_Dash}",
+      "{Key:DashAttack}", "{Key:Jump}", "{Key:Interactive}",
+      "{Key:SkillSlot1}", "{Key:GP_SkillSlot1}",
+      "{Key:Horizontal:negative}", "{Key:Horizontal:positive}",
+      "{Key:Vertical:negative}", "{Key:Vertical:positive}",
+      "{Key:+}", "{Key:GP_RightStick}"
+    ],
+    "preserve_choice_separator": "|"
+  },
+  "anomaly_resolutions": {
+    "DialogueTable": {
+      "swapped_lines_follow_ko": [
+        "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_4B00C0_DIALOGUE",
+        "DLG_TIMELINE_CUTSCENE_HighRealmOpening_TheLord_5BBBC4_DIALOGUE",
+        "DLG_TIMELINE_CUTSCENE_HighRealmOpening_PLAYER_5985D1_DIALOGUE",
+        "DLG_TIMELINE_CUTSCENE_HighRealmOpening_PLAYER_58ACA2_DIALOGUE",
+        "DLG_TIMELINE_CUTSCENE_HighRealmOpening_PLAYER_D101E2_DIALOGUE",
+        "DLG_TIMELINE_CUTSCENE_HighRealmOpening_PLAYER_5C8B47_DIALOGUE",
+        "DLG_TIMELINE_CUTSCENE_HighRealmOpening_PLAYER_18A008_DIALOGUE",
+        "DLG_Timeline_ch01_aki_midboss_end_Player_723572_DIALOGUE",
+        "DLG_Timeline_ch01_aki_midboss_end_Player_D9CB6F_DIALOGUE",
+        "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_9959C4_DIALOGUE",
+        "DLG_TIMELINE_CUTSCENE_Kanae_Phase1_Start_KANAE_39EB36_DIALOGUE"
+      ],
+      "lorem_ipsum_in_en_follow_ko": [
+        "DLG_Timeline_Branch_Template_Branch_CP_D5A755_OPT_05F424",
+        "DLG_Timeline_Branch_Template_Branch_CP_D5A755_OPT_F7E7FB",
+        "DLG_Timeline_Branch_Template_Dialogue_2E68E9_DIALOGUE",
+        "DLG_Timeline_Branch_Template_Dialogue_2E68E9_NAME",
+        "DLG_Timeline_Branch_Template_Dialogue_494CB0_DIALOGUE",
+        "DLG_Timeline_Branch_Template_Dialogue_494CB0_NAME",
+        "DLG_Timeline_Branch_Template_Dialogue_730BA2_DIALOGUE",
+        "DLG_Timeline_Branch_Template_Dialogue_730BA2_NAME",
+        "DLG_Timeline_Branch_Template_Dialogue_9F6722_DIALOGUE",
+        "DLG_Timeline_Branch_Template_Dialogue_9F6722_NAME"
+      ],
+      "template4_use_en_korean_text_instead_of_ko_stub": [
+        "DLG_Timeline_NPC_Interact_Template4_Dialogue(1)_683BD6_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template4_Dialogue(1)_B0B0F2_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template4_Dialogue(1)_C30489_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template4_Dialogue_326475_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template4_Dialogue_97FB6E_DIALOGUE"
+      ],
+      "template2_and_template5_mismatched_or_missing_en_follow_ko": [
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue(1)_32236F_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue(1)_32236F_NAME",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue(1)_8348F8_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue(1)_CA2769_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue(1)_CA2769_NAME",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue(2)_119DA6_NAME",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue(2)_E3EC60_NAME",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue_0F14AE_NAME",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue_1CA13A_NAME",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue_2B214B_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue_46E638_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue_4DE4CD_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue_618172_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue_6D37B4_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue_91AB67_NAME",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue_B18096_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue_BC0D82_NAME",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue_CB10E8_NAME",
+        "DLG_Timeline_NPC_Interact_Template2_Dialogue_E110D0_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue(1)_041DC5_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue(1)_041DC5_NAME",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue(1)_6FF9DF_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue(1)_6FF9DF_NAME",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue(1)_91A55F_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue(1)_91A55F_NAME",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue(1)_B06E71_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue(1)_B06E71_NAME",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue(2)_240E2B_NAME",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue(2)_4E6F01_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue(2)_4E6F01_NAME",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue(2)_A52162_NAME",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue(2)_CDDA00_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue(2)_CDDA00_NAME",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue_69B64E_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue_69B64E_NAME",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue_874276_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue_874276_NAME",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue_B31432_DIALOGUE",
+        "DLG_Timeline_NPC_Interact_Template5_Dialogue_B31432_NAME",
+        "DLG_Timeline_NPC_SelfTalk_Template_Dialogue_E41048_DIALOGUE"
+      ]
+    },
+    "ItemTable": {
+      "use_en_field_real_content_ignore_ko_stub_or_duplicate": {
+        "ITEM_0D2FC927_P1_B343C6": "锋利钢片",
+        "ITEM_0D2FC927_P1_7E3A83": "从破损苦无上崩落的钢片。\n刃口犹锋，可用作锻造新苦无的材料。",
+        "ITEM_29F8C7AF_P1_B343C6": "锋利钢片",
+        "ITEM_29F8C7AF_P1_7E3A83": "从破损苦无上崩落的钢片。\n刃口犹锋，可用作锻造新苦无的材料。",
+        "ITEM_305D10B4_P1_B343C6": "锋利钢片",
+        "ITEM_305D10B4_P1_7E3A83": "从破损苦无上崩落的钢片。\n刃口犹锋，可用作锻造新苦无的材料。",
+        "ITEM_5915C3A0_P2_69CFD3": "Translate from en (real Bronze Citadel Bundlebug stat block; ko has duplicated Ikane letter).",
+        "ITEM_5915C3A0_P5_837CDA": "Translate from en (real Lake Bundlebug stat block; ko has duplicated Ikane letter)."
+      },
+      "truncated_en_follow_full_ko": [
+        "ITEM_5915C3A0_P2_691538",
+        "ITEM_5915C3A0_P3_8D1CB6",
+        "ITEM_5915C3A0_P3_B1EEEF"
+      ],
+      "sample_and_template_placeholder_entries_follow_ko": [
+        "ITEM_96F14B9A_*",
+        "ITEM_AD171FAF_*",
+        "POPUP_Scr_PopUpTemplate_*",
+        "ITEM_5915C3A0_P2_017168",
+        "ITEM_5915C3A0_P2_275BF9",
+        "ITEM_5915C3A0_P2_7413DD",
+        "ITEM_5915C3A0_P2_EA224C"
+      ]
+    },
+    "TutorialTable": {
+      "assassinate_popup_p1_keyboard_1": "Use {Key:Attack} from ko (NOT {Key:GP_Attack} bug in en) and preserve <color=yellow> highlight.",
+      "kunai_teleport_popup_p1_keyboard_1": "Translate from en (ko is empty): {Key:Throw} 朝鼠标光标方向投掷<color=yellow>苦无</color>。",
+      "POPUP_Scr_PopUpTemplate_*": "Translate all non-empty ko placeholder labels cleanly; leave empty strings empty."
+    },
+    "ReportTable": {
+      "REPORT_LABEL_UNIT": "名"
+    },
+    "UITable": {
+      "boss_intro_cards_localize_to_zh_CN": {
+        "UI_Boss_Kanae": "佳奈惠",
+        "UI_Boss_Kanae_Title": "公主",
+        "UI_Boss_KanaeDoorKeeper": "亚树",
+        "UI_Boss_KanaeDoorKeeper_Title": "守护者"
+      }
+    }
+  }
+}
